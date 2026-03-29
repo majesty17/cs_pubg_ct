@@ -110,7 +110,7 @@ namespace cs_pubg_ct
 
         private async void button1_Click(object sender, EventArgs e)
         {
-            string ret = await RecognizeRightTopArea(600, 800);
+            string ret = await RecognizeRightTopArea(500, 600);
             textBox1.Text = ret;
         }
 
@@ -138,6 +138,7 @@ namespace cs_pubg_ct
                 using (MemoryStream ms = new MemoryStream())
                 {
                     bmp.Save(ms, ImageFormat.Png);
+                    pictureBox1.Image = bmp;
                     ms.Position = 0;
 
                     // 3. ½« .NET Stream ×ª»»Îª Windows Runtime Stream

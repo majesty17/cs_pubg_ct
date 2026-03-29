@@ -30,11 +30,13 @@
         {
             button1 = new Button();
             textBox1 = new TextBox();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // button1
             // 
-            button1.Location = new Point(139, 510);
+            button1.Location = new Point(97, 682);
             button1.Name = "button1";
             button1.Size = new Size(94, 29);
             button1.TabIndex = 0;
@@ -44,25 +46,36 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(63, 307);
+            textBox1.Location = new Point(61, 472);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(186, 159);
             textBox1.TabIndex = 1;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(41, 34);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(266, 402);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 2;
+            pictureBox1.TabStop = false;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(9F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(319, 740);
+            Controls.Add(pictureBox1);
             Controls.Add(textBox1);
             Controls.Add(button1);
             FormBorderStyle = FormBorderStyle.FixedToolWindow;
             Name = "Form1";
-            Opacity = 0.5D;
+            Opacity = 0.95D;
             Text = "Form1";
             FormClosing += Form1_FormClosing;
             Load += Form1_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -71,5 +84,6 @@
 
         private Button button1;
         private TextBox textBox1;
+        private PictureBox pictureBox1;
     }
 }
